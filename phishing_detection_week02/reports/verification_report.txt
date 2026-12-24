@@ -1,0 +1,77 @@
+
+PHISHING DETECTION SYSTEM
+WEEK 02 - VERIFICATION REPORT
+========================================
+
+
+1. DATASET SUMMARY
+----------------------------------------
+Original records: 15358
+Valid URL records: 11903
+Invalid URL records: 3455
+
+2. DUPLICATE ANALYSIS
+----------------------------------------
+Duplicate URL records: 14
+Unique registered domains: 9648
+Repeated domains: 718
+Conflicting label records: 0
+Removed exact duplicates: 4
+
+3. CAMPAIGN ANALYSIS
+----------------------------------------
+Possible campaigns: 119
+Campaign-associated records: 1353
+Independent groups: 8955
+
+4. FINAL DATASET
+----------------------------------------
+Final eligible records: 11899
+Benign records: 7773
+Phishing records: 4126
+
+5. GROUPED PARTITIONS
+----------------------------------------
+Training records: 8519
+Validation records: 1564
+Testing records: 1816
+
+            records  domains  groups  percentage
+partition                                       
+Test           1734     1448    1448       14.57
+Train          8427     6753    6753       70.82
+Validation     1738     1447    1447       14.61
+
+6. OVERLAP VERIFICATION
+----------------------------------------
+                       Train vs Validation  Train vs Test  Validation vs Test
+Domain overlap                           0              0                   0
+Campaign overlap                         0              0                   0
+Group overlap                            0              0                   0
+URL overlap                              0              0                   0
+Serial number overlap                    0              0                   0
+
+7. PARSER TESTING
+----------------------------------------
+Total tests: 21
+Passed tests: 21
+Failed tests: 0
+Pass rate: 100.00%
+
+8. OFFLINE PROCESSING
+----------------------------------------
+URL parsing: Local string processing
+Domain extraction: Bundled public suffix list
+Campaign detection: Archived webpage text hashing
+Live website visits: Not performed by this code
+HTTP requests: Not used by this code
+DNS requests: Not used by this code
+
+9. LIMITATIONS
+----------------------------------------
+Campaign IDs represent possible relationships.
+Exact text hashing cannot identify all campaigns.
+Partition row percentages may differ from targets.
+URL syntax validity does not establish website safety.
+
+========================================

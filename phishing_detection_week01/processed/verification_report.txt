@@ -1,0 +1,45 @@
+
+WEEK 01 - DATA COLLECTION AND VERIFICATION REPORT
+
+Project: Advanced Phishing Detection System
+Dataset: CompPhish
+Dataset Version: Version 5
+DOI: 10.17632/fmbs4kp9wz.5
+License: CC BY 4.0
+
+1. DATASET SUMMARY
+Total records: 15358
+Phishing records (label 1): 7204
+Legitimate records (label 0): 8154
+
+2. HTML MATCHING
+Matched HTML records: 15358
+Unmatched HTML records: 0
+Duplicate serial numbers: 0
+
+3. TEXT EXTRACTION
+Extracted text records: 14971
+Empty text records: 387
+Text extraction errors: 0
+
+4. URL VALIDATION
+Duplicate URLs: 7
+URLs still in Markdown format: 0
+Missing domains: 0
+
+5. SOURCE AND DATE INFORMATION
+Data collection period: September 2024 to August 2025
+Dataset publication date: 14 December 2026
+Per-record archive dates: Not supplied in the manifest metadata.
+HTML matching key: serial_number
+
+6. LIMITATIONS
+- Empty text records have been retained.
+- Matching confirms that an HTML file exists for the serial number.
+- Per-record archival timestamps have not been established.
+- Underlying source feeds have not been independently downloaded
+  or re-verified in this task.
+- Dataset attribution and applicable license conditions must
+  be retained when reusing the data.
+
+Report generated: 2026-12-16
