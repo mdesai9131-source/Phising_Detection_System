@@ -1,0 +1,60 @@
+
+========================================
+ADVANCED PHISHING DETECTION SYSTEM
+WEEK 03 - VERIFICATION REPORT
+========================================
+
+1. DATASET SUMMARY
+
+Original records: 11899
+Final records: 11899
+Successful extractions: 11899
+Extraction errors: 0
+
+2. FEATURE SUMMARY
+
+Total lexical features: 35
+Discrete features: 26
+Continuous features: 5
+Binary features: 4
+
+3. VALIDATION SUMMARY
+
+Total manual feature tests: 58
+Passed tests: 56
+Failed tests: 2
+Pass rate: 96.55%
+
+Malformed URL tests: 11
+Malformed tests passed: 11
+
+4. DATA QUALITY
+
+Missing feature values:
+0
+
+Duplicate serial numbers:
+0
+
+5. DATASET PARTITIONS
+
+Train records: 8519
+Validation records: 1564
+Test records: 1816
+
+Available overlap checks passed: True
+Unavailable checks: []
+
+6. SECURITY VERIFICATION
+
+URL processing: Offline
+Network requests: None
+Website visits: None
+Original labels: Preserved
+Original partitions: Preserved
+
+7. FINAL STATUS
+
+FAIL - Resolve feature errors
+
+========================================
